@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "AGENT_HITL_CLIENT=claude node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/hitl-island-hook.mjs\"",
+            "timeout": 600
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "AGENT_HITL_CLIENT=claude AGENT_HITL_PRETOOL_FALLBACK=1 node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/hitl-island-hook.mjs\"",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

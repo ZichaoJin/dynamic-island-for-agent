@@ -1,0 +1,24 @@
+{
+  "name": "agent-hitl-island",
+  "version": "0.1.0",
+  "description": "Dynamic-island style local HITL approvals for coding agents.",
+  "author": {
+    "name": "ACloudLabs Unofficial"
+  },
+  "homepage": "https://github.com/your-org/agent-hitl-island",
+  "repository": "https://github.com/your-org/agent-hitl-island",
+  "license": "Apache-2.0",
+  "interface": {
+    "displayName": "Agent HITL Island",
+    "shortDescription": "Top floating HITL approvals",
+    "longDescription": "Shows a macOS dynamic-island style overlay when a local agent asks for human approval, then returns approve or deny through the client hook.",
+    "developerName": "ACloudLabs Unofficial",
+    "category": "Productivity",
+    "defaultPrompt": "Use Agent HITL Island hooks to surface local permission requests in a top floating approval UI. Do not send sensitive data to external services.",
+    "capabilities": [
+      "Read",
+      "Run"
+    ],
+    "websiteURL": "https://github.com/your-org/agent-hitl-island"
+  }
+}

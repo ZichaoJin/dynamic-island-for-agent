@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "agent-hitl-island/permission-request",
+            "command": "AGENT_HITL_CLIENT=qoderwork node \"__PLUGIN_ROOT__/hooks/scripts/hitl-island-hook.mjs\"",
+            "timeout": 600,
+            "statusMessage": "agent hitl island"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "agent-hitl-island/pre-tool-fallback",
+            "command": "AGENT_HITL_CLIENT=qoderwork AGENT_HITL_PRETOOL_FALLBACK=1 node \"__PLUGIN_ROOT__/hooks/scripts/hitl-island-hook.mjs\"",
+            "timeout": 600,
+            "statusMessage": "agent hitl island"
+          }
+        ]
+      }
+    ]
+  }
+}

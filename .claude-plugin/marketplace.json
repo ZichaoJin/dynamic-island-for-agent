@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "description": "Installable agent plugin that surfaces local HITL permission requests in a macOS dynamic-island style overlay.",
+    "version": "0.1.0"
+  },
+  "name": "agent-hitl-island",
+  "owner": {
+    "name": "ACloudLabs Unofficial"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Shows a top floating island when a local agent needs human approval and returns approve/deny to the client hook.",
+      "keywords": [
+        "hitl",
+        "dynamic-island",
+        "codex",
+        "claude-code",
+        "qoderwork"
+      ],
+      "name": "agent-hitl-island",
+      "source": "./plugins/agent-hitl-island",
+      "version": "0.1.0"
+    }
+  ]
+}

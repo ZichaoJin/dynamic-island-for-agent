@@ -1,0 +1,17 @@
+{
+  "author": {
+    "name": "ACloudLabs Unofficial"
+  },
+  "description": "Dynamic-island style local HITL approvals for coding agents.",
+  "homepage": "https://github.com/your-org/agent-hitl-island",
+  "keywords": [
+    "hitl",
+    "approval",
+    "dynamic-island",
+    "agent"
+  ],
+  "license": "Apache-2.0",
+  "name": "agent-hitl-island",
+  "repository": "https://github.com/your-org/agent-hitl-island",
+  "version": "0.1.0"
+}

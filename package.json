@@ -1,0 +1,10 @@
+{
+  "name": "agent-hitl-island-repo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate-repo.mjs && node --check plugins/agent-hitl-island/hooks/scripts/hitl-island-hook.mjs && node --check plugins/agent-hitl-island/hooks/scripts/display-island.mjs",
+    "demo": "node plugins/agent-hitl-island/hooks/scripts/display-island.mjs --demo"
+  }
+}
